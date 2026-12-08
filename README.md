@@ -1973,6 +1973,7 @@ If you want to add projects here, do a pull request or open an issue!
 - [build2](https://github.com/build2/build2) : build2 build system
 - [rcrl](https://github.com/onqtam/rcrl) : Read-Compile-Run-Loop: tiny and powerful interactive C++ compiler (REPL)
 - [LibreSprite](https://github.com/LibreSprite/LibreSprite) : Animated sprite editor & pixel art tool -- Fork of the last GPLv2 commit of Aseprite
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) : 8,573+ CC0 1.0 GLB 3D game assets across 38 categories with a public JSON catalog (`catalog.json`) and GPL-3.0 Blender add-on
 - [smldbg](https://github.com/progbits/smldbg) : A small, dependency free debugger.
 - [training-kit](https://github.com/github/training-kit) : Open source cheat sheets for Git and GitHub
 - [SZZUnleashed](https://github.com/wogscpar/SZZUnleashed) : An implementation of the SZZ algorithm, i.e., an approach to identify bug-introducing commits.
