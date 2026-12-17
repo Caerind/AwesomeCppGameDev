@@ -753,6 +753,7 @@ If you want to add projects here, do a pull request or open an issue!
 - [Falcor](https://github.com/NVIDIAGameWorks/Falcor) : Real-Time Rendering Framework
 - [BlueshiftEngine](https://github.com/PolygonTek/BlueshiftEngine) : Blueshift is a cross-platform 3D game engine implemented in C++. it's free, open-source, and works on Windows, macOS, iOS, and Android. The project is currently in an early stage of development.
 - [crogine](https://github.com/fallahn/crogine) : SDL2 Based Game Framework for mobile devices
+- [Open 3D Engine (O3DE)](https://github.com/o3de/o3de) : Apache 2.0 multi-platform 3D game engine written in C++
 - [lumberyard](https://github.com/aws/lumberyard) : Amazon Lumberyard is a free AAA game engine deeply integrated with AWS and Twitch – with full source.
 - [saiga](https://github.com/darglein/saiga) : 
 - [gincu](https://github.com/wqking/gincu) : Gincu -- a simple match three game, game engine, and game framework written in C++
