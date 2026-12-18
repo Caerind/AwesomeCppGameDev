@@ -1836,6 +1836,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [lua-languages](https://github.com/hengestone/lua-languages) : Languages that compile to Lua
   - [luvit](https://github.com/luvit/luvit) : Lua + libUV + jIT = pure awesomesauce
   - [luamod](https://github.com/DontBelieveMe/luamod) : C++11 API for binding Lua and C++, targeted at scripting for games
+  - [LuaBridge](https://github.com/vinniefalco/LuaBridge) : A lightweight, dependency-free library for binding Lua to C++
 - Python
   - [zippypy](https://github.com/shooshx/zippypy) : A simple, lightweight Python 2.7 interpreter, with predictable memory management and without global locks.
   - [pybind11](https://github.com/pybind/pybind11) : Seamless operability between C++11 and Python
