@@ -1740,7 +1740,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [seasocks](https://github.com/mattgodbolt/seasocks) : Simple, small, C++ embeddable webserver with WebSockets support
   - [libhttpserver](https://github.com/etr/libhttpserver) : C++ library for creating an embedded Rest HTTP server (and more)
   - [open-match](https://github.com/googleforgames/open-match) : Flexible, extensible, and scalable video game matchmaking.
-  - [hifi](https://github.com/highfidelity/hifi) : Open source client/server software for creating shared VR environments. Docs at http://docs.highfidelity.com We are hiring: http://highfidelity.com/jobs Also, PT work available at http://worklist.net
+  - [hifi](https://github.com/highfidelity/hifi) : Open source client/server software for creating shared VR environments. Also, PT work available at http://worklist.net
   - [crow](https://github.com/ipkn/crow) : Crow is very fast and easy to use C++ micro web framework (inspired by Python Flask)
   - [agones](https://github.com/googleforgames/agones) : Dedicated Game Server Hosting and Scaling for Multiplayer Games on Kubernetes
   - [civetweb](https://github.com/civetweb/civetweb) : Embedded C/C++ web server
@@ -1843,7 +1843,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [python-cheatsheet](https://github.com/gto76/python-cheatsheet) : Comprehensive Python Cheatsheet
   - [zippypy](https://github.com/intigua/zippypy) : A simple, lightweight Python 2.7 interpreter, with predictable memory management and without global locks.
 - Javascript
-  - [jerryscript](https://github.com/ARMmbed/jerryscript) : Ultra-lightweight JavaScript engine for the Internet of Things. http://samsung.github.io/jerryscript
+  - [jerryscript](https://github.com/ARMmbed/jerryscript) : Ultra-lightweight JavaScript engine for the Internet of Things. https://github.com/jerryscript-project/jerryscript
   - [em-dosbox](https://github.com/dreamlayers/em-dosbox) : An Emscripten port of DOSBox
   - [duktape](https://github.com/svaarala/duktape) : Duktape - embeddable Javascript engine with a focus on portability and compact footprint
   - [mjs](https://github.com/cesanta/mjs) : Embedded JavaScript engine for C/C++
