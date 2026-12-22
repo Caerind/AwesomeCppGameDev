@@ -883,6 +883,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [UE4-Cpp-Tutorials](https://github.com/orfeasel/UE4-Cpp-Tutorials) : This repository contains all the code I've written in my website tutorials regarding the implementation of Game Systems inside UE4
   - [EpicSurvivalGameSeries](https://github.com/tomlooman/EpicSurvivalGameSeries) : Third-person Survival Game for Unreal Engine 4.
   - [UnrealImGui](https://github.com/segross/UnrealImGui) : Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4.
+  - [Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal) : Unreal Engine 5 editor plugin for validating and importing models and textures from Seele Web.
 - Emulators
   - [chips](https://github.com/floooh/chips) : 8-bit chip and system emulators in standalone C headers
   - [RetroArch](https://github.com/libretro/RetroArch) : Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.
