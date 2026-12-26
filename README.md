@@ -234,6 +234,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [enkiMI](https://github.com/dougbinks/enkiMI) : C and C++ Minecraft Importer library
   - [sjson](https://github.com/dougbinks/sjson) : sjson: no {} needed around the whole file; "=" is allowed instead of ":"; quotes around the key are optional; commas after values are optional; read access through compile time hashes much faster t…
   - [OpenFBX](https://github.com/nem0/OpenFBX) : Lightweight open source FBX importer
+  - [ufbx](https://github.com/ufbx/ufbx) : Single source file FBX loader for C and C++
   - [fbx](https://github.com/origamicomet/fbx) : Single-file binary FBX importer.
   - [tinyobjloader](https://github.com/syoyo/tinyobjloader) : Tiny but powerful single file wavefront obj loader
   - [DevIL](https://github.com/DentonW/DevIL) : Developer's Image Library (DevIL) is a cross-platform image library utilizing a simple syntax to load, save, convert, manipulate, filter, and display a variety of images with ease. It is highly por…
