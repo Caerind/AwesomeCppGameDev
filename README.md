@@ -2118,6 +2118,7 @@ If you want to add projects here, do a pull request or open an issue!
 - [data-oriented-design](https://github.com/dbartolini/data-oriented-design) : A curated list of data oriented design resources.
 - [awesome-actions](https://github.com/sdras/awesome-actions) : A curated list of awesome actions to use on GitHub
 - [awesome-raylib](https://github.com/Rabios/awesome-raylib) : A curated list of awesome stuff for raylib; the simple and easy-to-use library to enjoy videogames programming.
+- [awesome-free-vst-plugins](https://github.com/haidood/awesome-free-vst-plugins) : Curated directory of permanently free and open-source VST3, AUv2, and CLAP audio plugins, synthesizers, and mixing tools.
 
 ## GameProgrammerPath
 [Back to top](#Index)
