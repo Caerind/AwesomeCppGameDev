@@ -227,6 +227,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [assfile](https://github.com/jtsiomb/assfile) : C library for accessing assets (read-only data) from many different sources, with an fopen/fread-like API.
   - [sjson](https://github.com/septag/sjson) : Fast and portable single-header C file Json encoder/decoder
   - [melo](https://github.com/jing-interactive/melo) : melo is mesh loader for OBJ, glTF2 and PLY
+  - [fastgltf](https://github.com/spnda/fastgltf) : Fast glTF 2.0 parser written in C++17
   - [jo](https://github.com/jpmens/jo) : JSON output from a shell
   - [huffandpuff](https://github.com/adamierymenko/huffandpuff) : Minimal Huffman coder/decoder
   - [fbx](https://github.com/jskorepa/fbx) : C++ Library for reading and writing FBX files
