@@ -664,6 +664,7 @@ If you want to add projects here, do a pull request or open an issue!
 
 ## Engines
 [Back to top](#Index)
+- [conqueror](https://github.com/conquerorsengine/conqueror) : 2D and 3D game engine with an editor, written in C++23. Own scripting languages, plus C#, Python, Java, Rust and Zig. MPL-2.0
 - [kengine](https://github.com/phisko/kengine) - The Koala engine is a type-safe and self-documenting implementation of an Entity-Component-System (ECS), with a focus on runtime extensibility and compile-time type safety and clarity.
 - [game](https://github.com/onqtam/game) : The culmination of everything I'm passionate about
 - [Enjon](https://github.com/MrFrenik/Enjon) : Game engine created using OpenGL and C++
