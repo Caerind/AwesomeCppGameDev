@@ -688,6 +688,7 @@ If you want to add projects here, do a pull request or open an issue!
 - [kiyosGameEngine](https://github.com/kiyoMatsui/kiyosGameEngine) : KiyoGameEngine is a small header only C++17 library, that provides boilerplate code for a small to medium sized games
 - [Wolf.Engine](https://github.com/WolfEngine/Wolf.Engine) : The Wolf is a comprehensive set of C++ open source libraries for realtime rendering, realtime streaming and game developing
 - [OpenXRay](https://github.com/OpenXRay/xray-16) : Improved version of the X-Ray engine, used in world famous S.T.A.L.K.E.R. game series by GSC Game World.
+- [Reify](https://github.com/reify-engine/reify) : Deterministic C++23 3D game engine (Apache-2.0 OR MIT) built for AI coding agents with 18 selective-link CMake modules, a frozen 208-byte C ABI, 0-bit x86_64/ARM64 simulation parity, Jolt Physics + Recast/Detour, native Linux Vulkan 1.4 & macOS Metal rendering, and a 107 KB zero-libm WASM32 playground.
 - [mintaro](https://github.com/dr-soft/mintaro) : A small framework for making simple games.
 - [DmitrysEngine](https://github.com/mrDIMAS/DmitrysEngine) : C99 cross-platform 3D game engine with absolute minimum of external dependencies
 - [libavg](https://github.com/libavg/libavg) : 
