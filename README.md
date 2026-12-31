@@ -1641,7 +1641,8 @@ If you want to add projects here, do a pull request or open an issue!
   - [box2d-lite](https://github.com/erincatto/box2d-lite) : A small 2D physics engine
   - [PlayRho](https://github.com/louis-langholtz/PlayRho) : Real-time oriented physics engine and library that's currently best suited for 2D games.
   - [liquidfun](https://github.com/google/liquidfun) : 2D physics engine for games
-- 3D Physics
+  - - [Chipmunk2D](https://github.com/slembcke/Chipmunk2D) : Fast and lightweight 2D rigid body physics library written in C
+  - 3D Physics
   - [bullet3](https://github.com/bulletphysics/bullet3) : Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
   - [PhysX-3.4](https://github.com/NVIDIAGameWorks/PhysX-3.4) : NVIDIA PhysX SDK 3.4
   - [ragdoll_simulator](https://github.com/SaladJack/ragdoll_simulator) : ragdoll simulator based on PhysX-3.3
