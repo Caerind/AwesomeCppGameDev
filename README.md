@@ -1460,6 +1460,7 @@ If you want to add projects here, do a pull request or open an issue!
   - [imtui](https://github.com/ggerganov/imtui) : ImTui: Immediate Mode Text-based User Interface
   - [nanogui](https://github.com/dalerank/nanogui) : Minimalistic C++/Python UI library for OpenGL/GLES/DX11/DX12/Vulkan
   - [nana](https://github.com/cnjinhao/nana) : a modern C++ GUI library
+  - [RmlUi](https://github.com/mikke89/RmlUi): A C++ user interface library based on HTML and CSS, designed for games and applications, with data binding and animations.
   - [nodegui](https://github.com/nodegui/nodegui) : A library for building cross-platform native desktop applications with Node.js and CSS
   - imgui
     - [imgui](https://github.com/ocornut/imgui) : Dear ImGui: Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependencies
