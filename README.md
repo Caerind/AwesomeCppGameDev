@@ -1641,11 +1641,12 @@ If you want to add projects here, do a pull request or open an issue!
   - [box2d-lite](https://github.com/erincatto/box2d-lite) : A small 2D physics engine
   - [PlayRho](https://github.com/louis-langholtz/PlayRho) : Real-time oriented physics engine and library that's currently best suited for 2D games.
   - [liquidfun](https://github.com/google/liquidfun) : 2D physics engine for games
-- 3D Physics
+- [Chipmunk2D](https://github.com/slembcke/Chipmunk2D) : A fast and lightweight 2D rigid body physics library written in C
+  - 3D Physics
   - [bullet3](https://github.com/bulletphysics/bullet3) : Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
   - [PhysX-3.4](https://github.com/NVIDIAGameWorks/PhysX-3.4) : NVIDIA PhysX SDK 3.4
   - [ragdoll_simulator](https://github.com/SaladJack/ragdoll_simulator) : ragdoll simulator based on PhysX-3.3
-  - [physics_playground](https://github.com/avoroshilov/physics_playground) : Improved version of real-time physics engine that couples FEM-based deformables and rigid body dynamics
+- [physics_playground](https://github.com/avoroshilov/physics_playground) : Improved version of real-time physics engine that couples FEM-based deformables and rigid body dynamics
   - [reactphysics3d](https://github.com/DanielChappuis/reactphysics3d) : Open source C++ physics engine library in 3D
   - [BVH-based-Collision-Detection-Scheme](https://github.com/littlemine/BVH-based-Collision-Detection-Scheme) : General broad-phase collision detection framework using BVH and BVTT front tracking.
   - [cyclone-physics](https://github.com/idmillington/cyclone-physics) : The Physics engine that accompanies the book "Game Physics Engine Design"
